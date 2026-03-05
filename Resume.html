@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi CV Cute & Girlie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-soft: #ffdde1;
+            --pink-dark: #ffafbd;
+            --lavender: #e2d1f9;
+            --text-color: #5d5d5d;
+            --white: #ffffff;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--pink-soft) 0%, var(--lavender) 100%);
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            width: 100%;
+            max-width: 800px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            overflow: hidden;
+            border: 5px solid var(--white);
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        /* Columna Izquierda (Sidebar) */
+        .sidebar {
+            background-color: #fff5f7;
+            flex: 1;
+            min-width: 250px;
+            padding: 40px 30px;
+            text-align: center;
+            border-right: 2px dashed var(--pink-dark);
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--pink-dark);
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #d88a8a;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            color: #b5838d;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            color: #d88a8a;
+            border-bottom: 2px solid var(--pink-soft);
+            padding-bottom: 5px;
+            margin-top: 30px;
+            font-size: 1.2rem;
+        }
+
+        .contact-info, .skills-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+
+        .contact-info li, .skills-list li {
+            margin-bottom: 10px;
+        }
+
+        .heart { color: var(--pink-dark); }
+
+        /* Columna Derecha (Contenido) */
+        .main-content {
+            flex: 2;
+            min-width: 300px;
+            padding: 40px;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+            position: relative;
+            padding-left: 20px;
+            border-left: 3px solid var(--pink-soft);
+        }
+
+        .job-title {
+            font-weight: 700;
+            color: #8e7dbe;
+            margin: 0;
+        }
+
+        .job-date {
+            font-size: 0.8rem;
+            font-style: italic;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Estilo de burbujas para Soft Skills */
+        .badge {
+            display: inline-block;
+            background: var(--pink-soft);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin: 5px 2px;
+            color: #a05d6b;
+        }
+
+        @media (max-width: 600px) {
+            .container { flex-direction: column; }
+            .sidebar { border-right: none; border-bottom: 2px dashed var(--pink-dark); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <img src="yopi.jpg" alt="Foto de Perfil" class="profile-pic">
+        
+        <h1>Itzel Mex</h1>
+        <p class="subtitle">Estudiante de Ingeniería de Software</p>
+
+        <h3 class="section-title">Contacto</h3>
+        <ul class="contact-info">
+            <li><span class="heart">❤</span> itzelmedinamex5@gmail.com</li>
+            <!-- <li><span class="heart">❤</span> +52 123 456 7890</li>
+            <li><span class="heart">❤</span> @tu_instagram</li>
+            <li><span class="heart">❤</span> Ciudad, País</li> -->
+        </ul>
+
+        <h3 class="section-title">Habilidades</h3>
+        <ul class="skills-list">
+            <li>✨ Docker</li>
+            <li>✨ HTML & CSS Basics</li>
+            <li>✨ REACT.JS</li>
+            <li>✨ git</li>
+            <li>✨ Python</li>
+            <li>✨ C/C++ </li>
+            <li>✨ Figma</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <section>
+            <h3 class="section-title">Sobre Mí</h3>
+            <p>Soy una persona apasionada por los detalles, la creatividad y el diseño. Me encanta transformar ideas en experiencias visuales y funcionales. ¡Siempre lista para aprender cosas nuevas!</p>
+        </section>
+
+        <section>
+            <h3 class="section-title">Proyectos</h3>
+            
+            <div class="experience-item">
+                <p class="job-title">App web tipo Duolingopara el aprendizaje de LSM</p>
+                <span class="job-date">2024</span>
+                <p>Desarrollé una aplicación web para el aprendizaje de Lengua de Señas Mexicana (LSM) inspirada en la aplicación Duolingo. Este proyecto desafió mis conocimientos en Backend y frontend, tambien me impulsó a aprender nuevas tecnologías.</p>
+            </div>
+
+            <div class="experience-item">
+                <p class="job-title">Sistema de Gestión de Almacenamiento</p>
+                <span class="job-date">2023</span>
+                <p>Diseñe un software de gestión de ventas para supermercados, utilizando java y javaswing; para optimizar las ventas, el inventario, y la gestión de clientes.</p>
+            </div>
+        </section>
+
+        <section>
+            <h3 class="section-title">Educación</h3>
+            <div class="experience-item">
+                <p class="job-title">Lic. en Ingeniería de Software</p>
+                <span class="job-date">Universidad Autónoma de Yucátan | 2022 - 2026</span>
+            </div>
+        </section>
+
+        <section>
+            <h3 class="section-title">Extra Sweet Skills</h3>
+            <span class="badge">Trabajo en equipo</span>
+            <span class="badge">Creatividad</span>
+            <span class="badge">Puntualidad</span>
+            <span class="badge">Empatía</span>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
